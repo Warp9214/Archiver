@@ -82,7 +82,7 @@ public final class BuildExe {
 
         Manifest manifest = new Manifest();
         manifest.getMainAttributes().put(Attributes.Name.MANIFEST_VERSION, "1.0");
-        manifest.getMainAttributes().put(Attributes.Name.MAIN_CLASS, "ua.kpi.archivator.Main");
+        manifest.getMainAttributes().put(Attributes.Name.MAIN_CLASS, "ua.kpi.archivator.ui.Main");
         manifest.getMainAttributes().put(Attributes.Name.CLASS_PATH, libraries.stream()
                 .map(p -> "lib/" + p.getFileName()).collect(java.util.stream.Collectors.joining(" ")));
         Path jar = output.resolve("Архіватор.jar");
