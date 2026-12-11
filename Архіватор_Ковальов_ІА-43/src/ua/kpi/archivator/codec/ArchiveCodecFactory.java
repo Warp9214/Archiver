@@ -2,7 +2,7 @@ package ua.kpi.archivator.codec;
 
 import ua.kpi.archivator.codec.ace.AceCodec;
 import ua.kpi.archivator.codec.rar.RarCodec;
-import ua.kpi.archivator.codec.zip.TarGzipCodec;
+import ua.kpi.archivator.codec.targzip.TarGzipCodec;
 import ua.kpi.archivator.codec.zip.ZipCodec;
 
 import java.io.IOException;
